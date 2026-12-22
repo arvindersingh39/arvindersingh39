@@ -10,7 +10,7 @@ well as what did.
 |---|---|
 | **[Variance risk premium](https://github.com/arvindersingh39/variance-risk-premium)** | Forecasts SPY variance 22 days ahead as accurately as at-the-money implied volatility, without using option prices, to decide when selling variance is worth it |
 | **[Neural credit-spread pricing](https://github.com/arvindersingh39/deep-learning-credit-risk-modeling)** | Training on realistic firms makes a neural pricer 3–4 times more accurate than the published uniform sampling, with the same network |
-| **[Regime-aware volatility forecasting](https://github.com/arvindersingh39/regime-aware-Time-series-forecasting)** | A recurrent network that knows the market regime beats ARCH and GARCH on 46 years of S&P 500 returns |
+| **[Regime-aware volatility forecasting](https://github.com/arvindersingh39/regime-aware-Time-series-forecasting)** | A recurrent network that knows the market regime beats ARCH and GARCH out of sample on S&P 500 volatility (2024–2025), after training on three decades of returns |
 | **[FX realized volatility](https://github.com/arvindersingh39/fx-realized-volatility)** | HAR models on 3.7 million one-minute EUR/USD bars, with 119 months of walk-forward tests |
 
 ## AI agents
